@@ -1,0 +1,5 @@
+public_ip_name      = "ashishpublicip"
+location            = "Central India"
+resource_group_name = "b18_g104"
+bastion_name        = "AzureBastionSubnet"
+subnetidbastion     = "/subscriptions/5377d8e3-d591-444c-8728-5bbf7bc30659/resourceGroups/b18_g104/providers/Microsoft.Network/virtualNetworks/vnetashish/subnets/AzureBastionSubnet"

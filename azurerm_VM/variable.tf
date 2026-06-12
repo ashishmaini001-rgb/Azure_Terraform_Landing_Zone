@@ -1,0 +1,6 @@
+# variable "nic" {
+
+# }
+variable "vms" {
+
+}
